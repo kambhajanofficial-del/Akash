@@ -1,0 +1,6 @@
+{
+  "name": "The Clockwork Nebula",
+  "description": "An interactive, beautifully illustrated 10-page educational storybook teaching the concept of cause and effect through the starry mechanical adventures of young mechanic Maeve.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
